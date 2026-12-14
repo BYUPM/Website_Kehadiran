@@ -1,0 +1,5 @@
+# Prevent direct execution of uploaded PHP/script files
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|php8|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

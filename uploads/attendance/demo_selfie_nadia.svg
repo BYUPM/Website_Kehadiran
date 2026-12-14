@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#g3)"/>
+  <circle cx="320" cy="170" r="68" fill="#e0e7ff"/>
+  <path d="M210 340 C210 265 430 265 430 340 Z" fill="#a5b4fc"/>
+  <rect x="32" y="365" width="576" height="84" rx="16" fill="rgba(15,23,42,0.75)"/>
+  <text x="56" y="402" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="bold">SELFIE CHECK-IN PKL (WEBRTC DEMO)</text>
+  <text x="56" y="430" fill="#c7d2fe" font-family="sans-serif" font-size="16">Nadia Putri Azzahra • XII RPL 1 • Status Telat</text>
+</svg>

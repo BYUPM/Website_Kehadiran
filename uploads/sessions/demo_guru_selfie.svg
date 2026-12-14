@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#g4)"/>
+  <circle cx="320" cy="170" r="68" fill="#ede9fe"/>
+  <path d="M210 340 C210 265 430 265 430 340 Z" fill="#c4b5fd"/>
+  <rect x="32" y="365" width="576" height="84" rx="16" fill="rgba(15,23,42,0.78)"/>
+  <text x="56" y="402" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="bold">SELFIE GURU MENGAJAR / PEMBIMBING</text>
+  <text x="56" y="430" fill="#ddd6fe" font-family="sans-serif" font-size="16">Budi Santoso, S.Pd • Pembukaan Sesi PKL XII RPL 1</text>
+</svg>
